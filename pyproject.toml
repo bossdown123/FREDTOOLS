@@ -29,7 +29,7 @@ all = [
   "pandas>=2.0"
 ]
 test = [
-  "pytest>=7.0"
+  "pytest>=9.0.3"
 ]
 
 [tool.setuptools]
