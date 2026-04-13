@@ -24,7 +24,7 @@ dependencies = [
 
 [project.optional-dependencies]
 all = [
-  "httpx>=0.24",
+  "httpx>=0.28.1",
   "pydantic>=2.0",
   "pandas>=2.0"
 ]
